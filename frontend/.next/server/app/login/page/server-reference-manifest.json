@@ -1,0 +1,20 @@
+{
+  "node": {
+    "002af25b9b5e05470551a0e2d98f0e5616a4593d02": {
+      "workers": {
+        "app/login/page": {
+          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/actions/auth.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "signInWithGoogle",
+          "filename": "actions/auth.ts"
+        }
+      },
+      "layer": {
+        "app/login/page": "action-browser"
+      },
+      "exportedName": "signInWithGoogle",
+      "filename": "actions/auth.ts"
+    }
+  },
+  "edge": {}
+}
